@@ -1,0 +1,121 @@
+.card {
+  width: 100%;
+  max-width: 380px;
+  padding: 32px 28px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  color: #111827;
+}
+
+@media (prefers-color-scheme: dark) {
+  .card {
+    background-color: #111827;
+    border-color: #374151;
+    color: #f3f4f6;
+  }
+}
+
+.iconWrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.serverError {
+  font-size: 13px;
+  color: #ef4444;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.input {
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background: transparent;
+  color: inherit;
+}
+
+@media (prefers-color-scheme: dark) {
+  .input {
+    border-color: #4b5563;
+  }
+}
+
+.input:focus {
+  border-color: #9ca3af;
+}
+
+.fieldError {
+  font-size: 12px;
+  color: #ef4444;
+}
+
+.submitBtn {
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.submitBtn:hover {
+  background-color: #2563eb;
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.toggle {
+  font-size: 13px;
+  text-align: center;
+  margin-top: 16px;
+  color: #6b7280;
+}
+
+.toggleBtn {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.toggleBtn:hover {
+  text-decoration: underline;
+}

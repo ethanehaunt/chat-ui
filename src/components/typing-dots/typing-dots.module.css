@@ -1,0 +1,37 @@
+.bubble {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 14px;
+  border-radius: 16px 16px 16px 4px;
+}
+
+/* Light mode */
+.bubble {
+  background-color: #f3f4f6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bubble {
+    background-color: #1f2937;
+  }
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #9ca3af;
+  animation: bounce 1.2s infinite ease-in-out;
+}
+
+@keyframes bounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-4px);
+  }
+}

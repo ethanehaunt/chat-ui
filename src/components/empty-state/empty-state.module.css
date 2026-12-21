@@ -1,0 +1,23 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 12px;
+}
+
+.icon {
+  color: #d1d5db;
+}
+
+@media (prefers-color-scheme: dark) {
+  .icon {
+    color: #4b5563;
+  }
+}
+
+.text {
+  font-size: 14px;
+  color: #9ca3af;
+}

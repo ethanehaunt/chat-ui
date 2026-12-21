@@ -1,0 +1,28 @@
+.bubbleOut {
+  background-color: #3b82f6;
+  color: white;
+  border-radius: 16px 16px 4px 16px;
+  padding: 8px 14px;
+  max-width: 320px;
+  word-wrap: break-word;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.bubbleIn {
+  background-color: #f3f4f6;
+  color: #111827;
+  border-radius: 16px 16px 16px 4px;
+  padding: 8px 14px;
+  max-width: 320px;
+  word-wrap: break-word;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bubbleIn {
+    background-color: #1f2937;
+    color: #f3f4f6;
+  }
+}

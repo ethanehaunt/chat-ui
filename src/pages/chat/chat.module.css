@@ -1,0 +1,20 @@
+.fullHeight {
+  height: 100%;
+}
+
+.desktop {
+  display: flex;
+  height: 100%;
+}
+
+.sidebarPane {
+  flex-shrink: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.chatPane {
+  flex: 1;
+  height: 100%;
+  min-width: 0;
+}
